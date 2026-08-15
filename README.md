@@ -1,3 +1,5 @@
+
+
 #FFMPEG编译指南
 
 此指南基于我们服务器的CentOS操作系统，内容涵盖了官方的 [Compile FFmpeg on CentOS](https://trac.ffmpeg.org/wiki/CompilationGuide/Centos) ，在此基础上增加了对rtmp,rtsp等协议的支持，并且替换了直接下载不到的库的git地址（libvpx库，ffmpeg源码库)。
@@ -15,7 +17,7 @@
 然后在你的HOME目录下创建一个新的文件夹，存放所有编译用到的文件：
 
 ```
-mkdir ~/ffmpeg_source
+mkdir ~/ffmpeg_sources
 ```
 
 ##2.编译需要用到的库或工具
@@ -199,4 +201,3 @@ make distclean
 rm -rf ~/ffmpeg_build ~/bin/{ffmpeg,ffprobe,ffserver,lame,vsyasm,x264,x265,yasm,ytasm}
 ```
 然后进入各个库的git目录运行 git pull即可，不过一般情况下，我们优先使用各个库的某一个稳定版本，不一定会使用最新版本，所以一般情况下不需要频繁的升级库。
-
